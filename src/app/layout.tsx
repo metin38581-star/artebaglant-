@@ -13,6 +13,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://artebaglant-.vercel.app"),
   title: "Arte Bağlantı Elemanları | Güvenin Bağlantı Noktası",
   description:
     "Piton kanca, çelik dübel, karabina, saplamalı çelik dübel açık ağız ve kapalı ağız üretimi. Endüstriyel kalitede bağlantı elemanları.",
