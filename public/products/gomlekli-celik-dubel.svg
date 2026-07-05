@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="sleeve" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6366f1"/>
+      <stop offset="100%" style="stop-color:#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="170" y="80" width="20" height="240" rx="2" fill="#94a3b8"/>
+  <rect x="155" y="100" width="50" height="80" rx="6" fill="none" stroke="url(#sleeve)" stroke-width="8"/>
+  <rect x="160" y="310" width="40" height="16" rx="3" fill="#475569"/>
+  <text x="200" y="380" text-anchor="middle" fill="#64748b" font-family="sans-serif" font-size="12">Gömlekli Çelik Dübel</text>
+</svg>
